@@ -1,6 +1,6 @@
-# SuperMart Billing System
+# Super Market Management System
 
-React + Vite supermarket billing app with cart management, barcode entry, printable invoice, recent bills, and Supabase support.
+A React + Vite supermarket billing app for managing products, cart checkout, printable invoices, and recent bills. It supports local browser storage and optional Supabase persistence.
 
 ## Features
 
@@ -9,6 +9,7 @@ React + Vite supermarket billing app with cart management, barcode entry, printa
 - Quantity edit, remove, discount, and tax
 - Print-ready bill preview
 - Recent bills saved in browser and optionally Supabase
+- Product and inventory management
 
 ## Setup
 
